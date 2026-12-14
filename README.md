@@ -55,5 +55,5 @@ claude mcp add --transport http policycodex https://mcp.policycodex.cloud/mcp \
 
 ## Release
 
-Bump `version` in `plugins/policycodex/.claude-plugin/plugin.json`, then sync this
-folder to the public repo. Users get it with `/plugin marketplace update policycodex`.
+Edit the source in the main PolicyCodex repo (`apps/claude-plugin/`), never this
+mirror. Release steps: `docs/CLI.md` → "Claude Code plugin (apps/claude-plugin)".
