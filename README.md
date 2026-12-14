@@ -13,22 +13,19 @@ needs to be able to clone the marketplace).
 ## Install (for customers)
 
 1. Create an org API key in PolicyCodex → **Settings → API keys**.
-2. Export it where Claude Code starts (shell profile, or `env` in `~/.claude/settings.json`):
-
-   ```bash
-   export POLICYCODEX_API_KEY=pcx_...
-   ```
-
-3. In Claude Code:
+2. In Claude Code:
 
    ```
    /plugin marketplace add Policy-Codex/claude-plugin
    /plugin install policycodex@policycodex
    ```
 
-4. Restart Claude Code and run `/mcp` to see `policycodex` connected.
+   Claude Code asks for the API key and keeps it in its credential store (the
+   macOS Keychain), not in `settings.json`. Change it later with
+   `/plugin configure policycodex@policycodex`. From a script:
+   `claude plugin install policycodex@policycodex --config api_key=pcx_...`.
 
-`POLICYCODEX_MCP_URL` overrides the server URL (staging, self-hosted).
+3. Run `/mcp` to see `policycodex` connected.
 
 ## Roll out to a whole team
 
@@ -44,13 +41,13 @@ folder is offered the marketplace and the plugin is turned on:
 }
 ```
 
-Each developer still sets their own `POLICYCODEX_API_KEY`. Never commit the key.
+Each developer is asked for their own key when the plugin is first enabled. Never commit a key.
 
 ## MCP only (no plugin)
 
 ```bash
 claude mcp add --transport http policycodex https://mcp.policycodex.cloud/mcp \
-  --header "Authorization: Bearer $POLICYCODEX_API_KEY"
+  --header "Authorization: Bearer pcx_..."
 ```
 
 ## Release

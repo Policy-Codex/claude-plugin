@@ -33,5 +33,5 @@ the base branch). Pass the repo file listing as `tree` when docs might be
 affected. Fix MUST-level findings; report the rest with their slugs.
 
 If the MCP server returns 401, the API key is missing or revoked: tell the user
-to set `POLICYCODEX_API_KEY` (an org API key from PolicyCodex → Settings → API
-keys) and restart Claude Code.
+to run `/plugin configure policycodex@policycodex` with a fresh org API key
+(PolicyCodex → Settings → API keys).

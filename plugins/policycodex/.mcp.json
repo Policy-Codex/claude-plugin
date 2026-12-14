@@ -2,8 +2,8 @@
   "mcpServers": {
     "policycodex": {
       "type": "http",
-      "url": "${POLICYCODEX_MCP_URL:-https://mcp.policycodex.cloud/mcp}",
-      "headers": { "Authorization": "Bearer ${POLICYCODEX_API_KEY}" }
+      "url": "https://mcp.policycodex.cloud/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.api_key}" }
     }
   }
 }
