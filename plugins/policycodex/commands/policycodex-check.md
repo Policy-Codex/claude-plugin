@@ -5,8 +5,9 @@ argument-hint: "[base-branch] [domain]"
 
 Check this change against the organisation's enforced standards.
 
-1. Base branch is `$1` if given, otherwise `main`. Get the diff with
-   `git diff $(git merge-base HEAD <base>)` plus any uncommitted changes.
+1. Base branch is `$1` if given, otherwise `main`. Find the merge base of
+   HEAD and that branch with `git merge-base`, then take `git diff` from it,
+   which includes uncommitted changes.
    If the diff is empty, say so and stop.
 2. Get the file listing with `git ls-files`.
 3. Call the policycodex `check_compliance` tool with the diff, the listing as

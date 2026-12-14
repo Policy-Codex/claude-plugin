@@ -21,7 +21,7 @@ In Claude Code:
 
 Then run `/mcp`, choose `policycodex` and sign in with your PolicyCodex account.
 If you belong to more than one organisation, pick the one to use on the consent
-screen. No API key is needed.
+screen.
 
 To pick up new versions: `/plugin marketplace update policycodex`, then update
 the plugin.
@@ -48,8 +48,7 @@ Each developer signs in with their own PolicyCodex account.
 claude mcp add --transport http policycodex https://mcp.policycodex.cloud/mcp
 ```
 
-Then sign in through `/mcp`. Scripts and CI can send an org API key instead
-(`Authorization: Bearer YOUR_API_KEY`, from Settings → API keys).
+Then sign in through `/mcp`.
 
 ## Release
 
