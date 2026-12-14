@@ -1,0 +1,13 @@
+{
+  "name": "policycodex",
+  "owner": { "name": "PolicyCodex" },
+  "metadata": { "description": "Official PolicyCodex plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "policycodex",
+      "source": "./plugins/policycodex",
+      "description": "Your organisation's governed engineering standards (MUST/SHOULD/MAY) in every Claude Code session, plus diff compliance checks.",
+      "category": "development"
+    }
+  ]
+}
