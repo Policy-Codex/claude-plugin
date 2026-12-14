@@ -1,7 +1,7 @@
 {
   "name": "policycodex",
   "displayName": "PolicyCodex",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "description": "Your organisation's governed engineering standards (MUST/SHOULD/MAY) in every Claude Code session, plus diff compliance checks.",
   "author": {
     "name": "PolicyCodex",
@@ -21,22 +21,10 @@
     "compliance",
     "policy-as-code"
   ],
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "PolicyCodex API key",
-      "description": "An org API key from PolicyCodex → Settings → API keys.",
-      "required": true,
-      "sensitive": true
-    }
-  },
   "mcpServers": {
     "policycodex": {
       "type": "http",
-      "url": "https://mcp.policycodex.cloud/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.api_key}"
-      }
+      "url": "https://mcp.policycodex.cloud/mcp"
     }
   }
 }

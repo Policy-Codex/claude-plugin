@@ -32,6 +32,7 @@ Run `check_compliance` on the unified diff of your change (`git diff` against
 the base branch). Pass the repo file listing as `tree` when docs might be
 affected. Fix MUST-level findings; report the rest with their slugs.
 
-If the MCP server returns 401, the API key is missing or revoked: tell the user
-to run `/plugin configure policycodex@policycodex` with a fresh org API key
-(PolicyCodex → Settings → API keys).
+If the `policycodex` server is not connected or returns 401, the user needs to
+sign in: tell them to run `/mcp`, choose `policycodex` and authenticate with
+their PolicyCodex account. A 403 means their account is not in the
+organisation they chose; they should reconnect and pick the right one.
