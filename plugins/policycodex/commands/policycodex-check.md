@@ -1,7 +1,6 @@
 ---
 description: Check the current branch's changes against your organisation's enforced PolicyCodex standards
 argument-hint: "[base-branch] [domain]"
-allowed-tools: Bash(git diff:*), Bash(git ls-files:*), Bash(git merge-base:*), mcp__plugin_policycodex_policycodex__check_compliance
 ---
 
 Check this change against the organisation's enforced standards.

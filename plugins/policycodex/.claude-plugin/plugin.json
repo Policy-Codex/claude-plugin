@@ -10,7 +10,7 @@
   "homepage": "https://www.policycodex.cloud",
   "repository": "https://github.com/Policy-Codex/claude-plugin",
   "license": "MIT",
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.policycodex.cloud",
   "privacyPolicyUrl": "https://www.policycodex.cloud/privacy",
   "termsOfServiceUrl": "https://www.policycodex.cloud/terms",
